@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KARUS1K 3 в 1: розчинна стримерка</title>
+<meta name="description" content="Стьоб, сплетні та готовка в одному пакетику. Залий окропом і дивись на Twitch.">
+<meta property="og:title" content="KARUS1K 3 в 1: розчинна стримерка">
+<meta property="og:description" content="Стьоб, сплетні та готовка в одному пакетику.">
+<meta name="theme-color" content="#ff9ccb">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%23c9155f' d='M7 2h18v28H7z'/><path fill='%23ffd92e' d='M7 2h18v6H7z'/></svg>">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="mute" id="mute" type="button">Звук: так</button>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="oil"><feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="13"/></filter></svg>
+<img class="fist" src="img/hand.webp" alt="">
+<svg class="boom" viewBox="0 0 560 420" aria-hidden="true"><path fill="#ffd92e" stroke="#35150f" stroke-width="9" d="M280 10l45 78 82-54-4 92 120-18-72 80 96 38-104 34 62 82-110-18 8 92-82-62-52 60-38-70-92 48 18-88-118 8 78-74L18 232l104-30L40 116l122 18-6-96 84 62z"/><text x="280" y="248" text-anchor="middle" fill="#c9155f" stroke="#fff" stroke-width="12" paint-order="stroke" transform="rotate(-8 280 220)">ВИРОК!</text></svg>
+
+<header class="hero" id="hero">
+  <div class="rays" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="pitch">
+      <h1 class="pop">Розчинна стримерка 3 в 1</h1>
+      <p>Стьоб, сплетні та готовка в одному пакетику. Залий окропом, не перемішуй, відкрий Twitch.</p>
+      <div class="acts">
+        <a class="btn" href="https://twitch.tv/karus1k">Дивитись на Twitch</a>
+        <button class="btn y" id="act" type="button">Розірвати пакетик</button>
+      </div>
+      <div class="verdict" id="verdict" aria-live="polite"></div>
+    </div>
+    <div class="stage" id="stage">
+      <div class="puppet" id="puppet"><div class="bob">
+        <img class="el" src="img/bunny.webp" alt=""><img class="er" src="img/bunny.webp" alt="">
+        <img class="pb" src="img/bunny.webp" alt="Каріна з рожевими вухами зайця тримає суддівський молоток">
+        <div class="mouth"></div><img class="jaw" src="img/bunny.webp" alt="">
+      </div></div>
+      <button class="sachet" id="sachet" type="button" aria-label="Розірвати пакетик KARUS1K 3 в 1"><span class="in">
+        <span class="strip foil"><b>відривати тут</b></span>
+        <span class="body foil"><span class="logo">KARUS1K</span><span class="print"></span><span class="three">3 в 1</span><span class="flav">стьоб, сплетні, готовка</span></span>
+      </span></button>
+      <svg class="crack" viewBox="0 0 600 600" preserveAspectRatio="none" aria-hidden="true"><path d="M180 240L90 170 60 90 10 40M180 240L60 280 0 260M180 240L120 350 140 440 90 560M180 240L290 300 320 400 420 470 440 600M180 240L250 150 240 70 300 0M180 240L340 210 430 130 590 90"/></svg>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="tick" aria-hidden="true"><div><span>Увага, увага! Пікмі на складі відсутні</span><span>Свіжі сплетні щостріму</span><span>Атмосфера присутня</span><span>Банка маккофе 333 ₴</span><span>Вечір в хату</span><span>Суд іде, встаньте з дивана</span></div></div>
+<section class="label">
+  <div class="wrap">
+    <div>
+      <h2>Що всередині</h2>
+      <blockquote>«Вечір в хату, я Каріна на стрімі може бути все: стьоб, сплетні, готовка їжі, трохи ІРЛ і смішнявки всякі. Атмосфера присутня»</blockquote>
+      <div class="cupbox">
+        <div class="saucer" id="saucer"><i class="steam"></i><i class="steam"></i><i class="steam"></i><canvas id="cup" width="440" height="440" role="img" aria-label="Обличчя Каріни розчиняється в чашці кави"></canvas></div>
+        <p class="cupsay" id="cupsay">Помішай Каріну в чашці</p>
+        <button class="btn y" id="stir" type="button">Помішати</button>
+      </div>
+    </div>
+    <div class="facts">
+      <h3>Харчова цінність стріму</h3>
+      <dl>
+        <div><dt>Стьоб</dt><dd style="display:contents"><i style="--w:100%"></i><span>з гіркою</span></dd></div>
+        <div><dt>Сплетні</dt><dd style="display:contents"><i style="--w:88%"></i><span>свіжого помелу</span></dd></div>
+        <div><dt>Готовка їжі</dt><dd style="display:contents"><i style="--w:55%"></i><span>як піде</span></dd></div>
+        <div><dt>ІРЛ</dt><dd style="display:contents"><i style="--w:20%"></i><span>трохи</span></dd></div>
+        <div><dt>Смішнявки</dt><dd style="display:contents"><i style="--w:73%"></i><span>всякі</span></dd></div>
+        <div><dt>Атмосфера</dt><dd style="display:contents"><i style="--w:96%"></i><span>присутня</span></dd></div>
+        <div><dt>Пікмі</dt><dd style="display:contents"><i style="--w:0%"></i><span>0 г</span></dd></div>
+      </dl>
+      <p>Зберігати у вкладці, подалі від начальника. Після відкриття вжити до кінця стріму.</p>
+    </div>
+  </div>
+</section>
+<section class="call" id="call">
+  <div class="wrap">
+    <div class="calltext">
+      <h2 class="pop">Вам дзвонить Каріна</h2>
+      <p id="callsay">Вона бачить твій курсор. І те, що ти досі не на стрімі.</p>
+    </div>
+    <div class="phone" id="phone"><div class="screen">
+      <svg class="facecam" id="facecam" viewBox="0 0 703 700" preserveAspectRatio="xMidYMin meet" role="img" aria-label="Обличчя Каріни впритул, очі стежать за курсором">
+        <defs><clipPath id="e1"><ellipse cx="205" cy="49" rx="63" ry="31"/></clipPath><clipPath id="e2"><ellipse cx="512" cy="78" rx="61" ry="32"/></clipPath><clipPath id="i1"><circle cx="201" cy="48" r="33"/></clipPath><clipPath id="i2"><circle cx="512" cy="77" r="33"/></clipPath><radialGradient id="sc"><stop offset=".4" stop-color="#e2d6d3"/><stop offset="1" stop-color="#b59a92"/></radialGradient></defs>
+        <rect width="703" height="700" fill="#3a1d12"/><image href="img/call.webp" width="703" height="598"/>
+        <g clip-path="url(#e1)"><ellipse cx="205" cy="49" rx="66" ry="36" fill="url(#sc)"/><g class="iris"><image href="img/call.webp" width="703" height="598" clip-path="url(#i1)"/></g></g>
+        <g clip-path="url(#e2)"><ellipse cx="512" cy="78" rx="64" ry="36" fill="url(#sc)"/><g class="iris"><image href="img/call.webp" width="703" height="598" clip-path="url(#i2)"/></g></g>
+      </svg>
+      <div class="callbar"><button type="button" id="drop" class="rnd red">Скинути</button><a class="rnd green" href="https://twitch.tv/karus1k">Відповісти</a></div>
+    </div></div>
+  </div>
+</section>
+<div class="tick r" aria-hidden="true"><div><span>Знижок немає, є респект</span><span>Картина маслом з душею</span><span>Жоскій респект міліанерам</span><span>Свічка в церкві входить у вартість</span><span>Будемо кентами в стімі</span></div></div>
+<section class="fight" id="fight">
+  <div class="wrap">
+    <h2 class="pop">Обери свою Каріну</h2>
+    <div class="arena">
+      <div class="hold"><div class="disc"></div><img id="f-img" src="img/c833.webp" alt=""></div>
+      <div class="card">
+        <h3 id="f-name"></h3><p id="f-desc"></p>
+        <dl id="f-stats"></dl>
+        <p class="spec"><b>Суперудар:</b> <span id="f-spec"></span></p>
+        <button class="btn y" id="f-go" type="button">В бій!</button>
+      </div>
+      <div class="roster" id="roster" role="group" aria-label="Бійці"></div>
+      <div class="vs" id="vs" hidden><img id="v1" alt=""><img id="v2" alt=""><b id="vtext">ПРОТИ</b><p id="vres" aria-live="polite"></p><button class="btn y" id="vclose" type="button">Ще раз</button></div>
+    </div>
+  </div>
+</section>
+<section class="shelf" id="shelf">
+  <div class="wrap">
+    <h2 class="pop">Ціни на полиці</h2>
+    <p class="lead">Місячні підписки на Base. У кожній є доступ до Telegram і Discord.</p>
+    <div class="rail a">
+      <a class="tag" href="https://base.monobank.ua/929mrfBWgjzvZW"><h3>банка маккофе</h3><div class="art"><svg viewBox="0 0 300 190"><g fill="none" stroke="#fff" stroke-width="8" class="halo"><circle cx="150" cy="62" r="54" stroke-dasharray="10 15"/></g><path class="flame" fill="#ff7a1a" stroke="#35150f" stroke-width="4" d="M150 20c26 32 26 60 0 66-26-6-26-34 0-66z"/><path class="flame" fill="#ffd92e" d="M150 48c12 16 12 28 0 32-12-4-12-16 0-32z"/><path fill="#fff" stroke="#35150f" stroke-width="5" d="M130 92c12-9 28-9 40 0v84h-40zM130 100c-10 18 6 24 0 46"/><path fill="#c9155f" stroke="#35150f" stroke-width="5" d="M96 172h108l-14 22h-80z"/></svg></div><p class="sum">333<i>₴/міс</i></p><ul><li>просто якщо хочете підтримати))</li><li>Поставлю свічку за ваше здоров'я в церкві</li></ul><u>Взяти банку</u></a>
+      <a class="tag" href="https://base.monobank.ua/929mrfBWgjzvZW"><h3>Житомирський перекуп</h3><div class="art" style="background:#fff"><svg viewBox="0 0 300 190" fill="none" stroke-linecap="round"><path class="sign" stroke="#c9155f" stroke-width="8" stroke-linejoin="round" d="M30 120C60 20 84 20 62 130 78 70 110 40 104 62 98 84 70 90 78 96 96 110 104 130 122 104 138 80 146 84 138 104 132 126 152 122 160 96 158 130 170 116 178 98 184 92 182 132 190 108 198 90 206 92 204 112 202 130 216 124 226 98 244 60 262 40 236 136 220 176 120 160 48 168"/></svg></div><p class="sum">555<i>₴/міс</i></p><ul><li>зроблю вам сігну</li><li>будемо кентами в стімі</li></ul><u>Стати перекупом</u></a>
+      <a class="tag" href="https://base.monobank.ua/929mrfBWgjzvZW"><h3>Арбітраж всі дєла</h3><div class="art" style="background:#9a8cff"><svg viewBox="0 0 300 190"><g class="corn" fill="#fff6c9" stroke="#35150f" stroke-width="3"><circle cx="130" cy="86" r="12" style="--x:-90px;--y:-50px;animation-delay:-0.00s"/><circle cx="139" cy="86" r="12" style="--x:-40px;--y:-90px;animation-delay:-0.26s"/><circle cx="148" cy="86" r="12" style="--x:10px;--y:-80px;animation-delay:-0.52s"/><circle cx="157" cy="86" r="12" style="--x:60px;--y:-90px;animation-delay:-0.78s"/><circle cx="166" cy="86" r="12" style="--x:100px;--y:-40px;animation-delay:-1.04s"/></g><path fill="#fff" stroke="#35150f" stroke-width="5" d="M92 88h116l-16 110h-84z"/><path fill="#c9155f" d="M112 91h18l6 99h-14zM164 91h18l-12 99h-14z"/><g fill="#fff6c9" stroke="#35150f" stroke-width="4"><circle cx="106" cy="84" r="15"/><circle cx="134" cy="76" r="17"/><circle cx="164" cy="78" r="16"/><circle cx="192" cy="84" r="15"/></g></svg></div><p class="sum">1000<i>₴/міс</i></p><ul><li>Привілеї попередніх рівнів</li><li>Перегляд фільмів на ваш вибір раз на місяць</li><li>Спільний геймінг</li></ul><u>Зайти в арбітраж</u></a>
+    </div>
+    <div class="rail b">
+      <a class="tag" href="https://base.monobank.ua/929mrfBWgjzvZW"><h3>Дірєктор маккохфе</h3><div class="art gold"></div><p class="sum">3000<i>₴/міс</i></p><ul><li>Привілеї попередніх рівнів</li><li>Вибір одної гри на проходження (до 10 годин) чи фільм на вибір в місяць</li><li>Унікальна картина маслом на полотні намальована з душею</li><li>і жоскій респект міліанерам</li></ul><u>Зайняти крісло дірєктора</u></a>
+      <a class="tag" href="https://base.monobank.ua/929mrfBWgjzvZW"><h3>власник півнухи</h3><div class="art" style="background:#7ed0ff"><svg viewBox="0 0 300 190"><path fill="none" stroke="#35150f" stroke-width="22" d="M196 78c58-8 58 78 0 70"/><path fill="none" stroke="#fff" stroke-width="11" d="M196 78c58-8 58 78 0 70"/><path fill="#ffb21e" stroke="#35150f" stroke-width="5" d="M96 50h104l-6 136H102z"/><g class="bub" fill="#ffe9a8"><circle cx="118" cy="170" r="5" style="animation-delay:-0.0s"/><circle cx="140" cy="170" r="5" style="animation-delay:-0.4s"/><circle cx="158" cy="170" r="5" style="animation-delay:-0.8s"/><circle cx="178" cy="170" r="5" style="animation-delay:-1.2000000000000002s"/></g><path class="foam" fill="#fff" stroke="#35150f" stroke-width="5" d="M90 60c-20-24 8-44 24-30 8-24 44-22 48-2 20-14 52 6 40 32 0 18-14 14-18 4-6 34-24 30-26 4-14 14-34 10-38-4-10 12-28 10-30-4z"/></svg></div><p class="sum">5000<i>₴/міс</i></p><ul><li>Привілеї попередніх рівнів</li><li>перегляд фільму з вами приватно дс</li></ul><u>Викупити півнуху</u></a>
+    </div>
+  </div>
+</section>
+
+<section class="night">
+  <div class="stars"></div><div class="lot"></div>
+  <svg class="azs" viewBox="0 0 250 120" aria-hidden="true"><path fill="#222" d="M20 20h210v22H20zM40 42h10v78H40zM200 42h10v78h-10z"/><path fill="#39ff4e" d="M16 14h218v8H16z"/><path fill="#fff3c0" d="M60 44h130v5H60z"/><path fill="#c9155f" d="M96 74h26v46H96z"/><path fill="#fff" d="M101 80h16v12h-16z"/></svg>
+  <div class="wrap">
+    <div class="say">
+      <p class="q">Тарелочніца і провінциалка, щей на твічі стрімлю</p>
+      <div class="acts"><button class="btn y" id="abd" type="button">Викрасти тарілкою</button><a class="btn" href="https://www.instagram.com/_karus1k/">Відкрити Instagram</a></div>
+    </div>
+  </div>
+  <div class="sky" id="sky">
+    <div class="beam"></div>
+    <img class="kar" src="img/karina.webp" alt="Каріна в картатому кашкеті та великому шарфі вночі на парковці">
+    <button class="ufo" id="ufo" type="button" aria-label="Викрасти Каріну тарілкою"><svg viewBox="0 0 340 170"><ellipse cx="170" cy="118" rx="160" ry="42" fill="#dfe6ee" stroke="#35150f" stroke-width="5"/><ellipse cx="170" cy="106" rx="160" ry="42" fill="#fff" stroke="#35150f" stroke-width="5"/><ellipse cx="170" cy="104" rx="138" ry="32" fill="none" stroke="#2b5fd9" stroke-width="7" stroke-dasharray="14 9"/><ellipse cx="170" cy="103" rx="100" ry="22" fill="#eef3f9"/><path fill="#8fd5a6" stroke="#35150f" stroke-width="4" d="M96 100c8-18 20-18 26 0z"/><path fill="#ffe1b0" stroke="#35150f" stroke-width="5" d="M100 104c6-34 46-44 66-40 34-4 64 14 72 40-40 14-100 14-138 0z"/><path fill="none" stroke="#35150f" stroke-width="4" stroke-linecap="round" d="M120 88c4 6 10 6 12 0m10-12c4 6 10 6 12 0m14-4c4 6 10 6 12 0m14 4c4 6 10 6 12 0m8 10c4 6 8 6 10 0"/><g fill="#ffd92e" stroke="#35150f" stroke-width="3"><circle cx="50" cy="132" r="8"/><circle cx="110" cy="147" r="8"/><circle cx="170" cy="151" r="8"/><circle cx="230" cy="147" r="8"/><circle cx="290" cy="132" r="8"/></g></svg></button>
+  </div>
+</section>
+<section class="game" id="game">
+  <div class="wrap">
+    <h2 class="pop">Тачка без прав</h2>
+    <p class="lead">Довези Каріну до стріму. Стрибок: пробіл, клік або тап. Збирай банки, не збивай гусей.</p>
+    <canvas id="run" width="1120" height="420" tabindex="0" role="img" aria-label="Гра: Каріна їде в тачці та перестрибує перешкоди"></canvas>
+    <p class="gameinfo"><span id="g-score">0 м, банок: 0</span><span id="g-best"></span></p>
+  </div>
+</section>
+<section class="bulk" id="bulk" data-h="12">
+  <div class="wrap">
+    <div>
+      <h2 class="pop">Стрім оптом дешевше</h2>
+      <p class="lead">За гроші Каріна може стрімити довше. Оберіть, скільки їй не спати.</p>
+      <fieldset class="pick" id="pick">
+        <legend>Скільки годин</legend>
+        <label><input type="radio" name="h" value="1"><span>+1 година</span></label>
+        <label><input type="radio" name="h" value="12" checked><span>12 годин</span></label>
+        <label><input type="radio" name="h" value="24"><span>24 години</span></label>
+      </fieldset>
+      <a class="btn" href="https://base.monobank.ua/929mrfBWgjzvZW#donate">Задонатити на стрім</a>
+    </div>
+    <div class="zomb" aria-hidden="true"><div class="cups" id="cups"></div><div class="head"><img src="img/karina.webp" alt=""><svg viewBox="0 0 660 1240"><g fill="#6a2f78"><path class="bag" d="M156 394q48 62 100 0-50 26-100 0zM298 386q50 62 100-4-50 30-100 4z" stroke="#6a2f78" stroke-width="10" stroke-opacity=".5"/></g><ellipse class="lid" cx="205" cy="364" rx="46" ry="25" fill="#eeb39f"/><ellipse class="lid" cx="347" cy="355" rx="46" ry="25" fill="#eeb39f"/></svg></div><div class="zz">Z z z</div></div>
+    <div class="slot"><div class="mach"></div><div class="slit"><div class="till" id="till" aria-live="polite">
+      <h3>Чек від KARUS1K</h3>
+      <p><span id="r-name"></span><span id="r-sum"></span></p>
+      <p><span>Виходить за годину</span><span id="r-per"></span></p>
+      <p><span>Сон</span><span id="r-sleep"></span></p>
+      <p class="t"><span>Разом</span><span id="r-total"></span></p>
+      <p class="n" id="r-note"></p>
+    </div></div></div>
+  </div>
+</section>
+
+<section class="museum" id="museum">
+  <div class="wrap"><h2 class="pop">Лувр імені Карусіка</h2><p class="lead">Тягни стіну вбік. Клікни по картині, щоб купити за підписку.</p></div>
+  <div class="wall" id="wall" tabindex="0" aria-label="Картини">
+    <button class="work" type="button"><span class="frame"><img src="img/m854.webp" alt="" loading="lazy"><em>Продано!</em></span><span class="plate"><b>Сикстинська Каріна</b>Стеля, фреска, підозра. 1 фото, 0 монтажу</span></button>
+    <button class="work" type="button"><span class="frame"><img src="img/m840.webp" alt="" loading="lazy"><em>Продано!</em></span><span class="plate"><b>Дама з ведмедиком</b>Ведмедик не пережив сеансу</span></button>
+    <button class="work" type="button"><span class="frame"><img src="img/m848.webp" alt="" loading="lazy"><em>Продано!</em></span><span class="plate"><b>Лоб, частина перша</b>Нижня половина обличчя доступна за підпискою</span></button>
+    <button class="work" type="button"><span class="frame"><img src="img/m839.webp" alt="" loading="lazy"><em>Продано!</em></span><span class="plate"><b>Дівчина з чипсом</b>Перлова сережка була дорожча</span></button>
+    <button class="work" type="button"><span class="frame"><img src="img/m842.webp" alt="" loading="lazy"><em>Продано!</em></span><span class="plate"><b>Привид питає, чи є чай</b>Видно лише тим, хто не спить о третій</span></button>
+    <button class="work" type="button"><span class="frame"><img src="img/m834.webp" alt="" loading="lazy"><em>Продано!</em></span><span class="plate"><b>Джоконда після зміни</b>Посмішка загадкова, грим водостійкий</span></button>
+    <button class="work" type="button"><span class="frame"><img src="img/m845.webp" alt="" loading="lazy"><em>Продано!</em></span><span class="plate"><b>Жовтий період</b>У художниці перегоріла нормальна лампа</span></button>
+    <button class="work" type="button"><span class="frame"><img src="img/m849.webp" alt="" loading="lazy"><em>Продано!</em></span><span class="plate"><b>Лоб, частина друга, мокра</b>Довгоочікуване продовження</span></button>
+    <button class="work" type="button"><span class="frame"><img src="img/m841.webp" alt="" loading="lazy"><em>Продано!</em></span><span class="plate"><b>Автопортрет у комбінезоні</b>Комбінезон теж дивиться</span></button>
+    <button class="work" type="button"><span class="frame"><img src="img/m844.webp" alt="" loading="lazy"><em>Продано!</em></span><span class="plate"><b>Графиня їде маршруткою</b>Передає за проїзд і прокляття</span></button>
+    <button class="work" type="button"><span class="frame"><img src="img/m847.webp" alt="" loading="lazy"><em>Продано!</em></span><span class="plate"><b>Гравітація зліва</b>Полотно повішене рівно, перевіряли</span></button>
+    <button class="work" type="button"><span class="frame"><img src="img/m837.webp" alt="" loading="lazy"><em>Продано!</em></span><span class="plate"><b>Пів носа на синьому тлі</b>Другу половину не знайдено</span></button>
+    <button class="work" type="button"><span class="frame"><img src="img/m843.webp" alt="" loading="lazy"><em>Продано!</em></span><span class="plate"><b>Суворість у ванній</b>Плитка бачила все</span></button>
+  </div>
+</section>
+<section class="para" id="para">
+  <div class="shine" aria-hidden="true"></div>
+  <h2>Світ, якби всі підписались на KARUS1K</h2>
+  <div class="angels" aria-hidden="true"><i class="ang a1"><img src="img/c836.webp" alt=""></i><i class="ang a2"><img src="img/c841.webp" alt=""></i><i class="ang a3"><img src="img/c835.webp" alt=""></i><i class="ang a4"><img src="img/c833.webp" alt=""></i><i class="ang a5"><img src="img/c840.webp" alt=""></i></div>
+  <a class="btn y" href="https://twitch.tv/karus1k">Наблизити цей світ</a>
+</section>
+<section class="gifts">
+  <div class="rays" aria-hidden="true"></div><button class="dvd" id="dvd" type="button" tabindex="-1" aria-hidden="true"></button>
+  <div class="wrap">
+    <div>
+      <svg class="gift" viewBox="0 0 150 130" aria-hidden="true"><path fill="#ffd92e" stroke="#35150f" stroke-width="5" d="M18 56h114v70H18z"/><path fill="#ff6fb3" d="M64 58h22v66H64z"/><g class="lidg"><path fill="#ffd92e" stroke="#35150f" stroke-width="5" d="M8 34h134v24H8z"/><path fill="#ff6fb3" stroke="#35150f" stroke-width="5" d="M75 34C40 34 34 4 54 4c14 0 20 18 21 30 1-12 7-30 21-30 20 0 14 30-21 30z"/></g></svg><h2 class="pop">Вішліст</h2>
+      <p>Список речей, які Каріна хоче. Вгадувати не треба, вона все записала.</p>
+      <a class="btn y" href="https://rewish.io/iuYGAA/wishes">Відкрити вішліст</a>
+    </div>
+    <div>
+      <img class="toast" src="img/c853.webp" alt="Каріна з жовтою кружкою"><h2 class="pop">Донат</h2>
+      <p>«тут можна бути спонсором хорошого настроююю)))) колегі, дякую за підтримку!!!ЦІНУЮ»</p>
+      <a class="btn y" href="https://base.monobank.ua/929mrfBWgjzvZW#donate">Стати спонсором настрою</a>
+    </div>
+  </div>
+</section>
+<section class="air">
+  <div class="wrap">
+    <div class="tv"><img src="img/air.webp" alt="Каріна біля стримерського мікрофона" loading="lazy"><b>ЕФІР</b></div>
+    <div><h2 class="pop">Мікрофон увімкнено, мозок за бажанням</h2><div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><a class="btn" href="https://twitch.tv/karus1k">Дивитись на Twitch</a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav aria-label="Соцмережі">
+      <a href="https://twitch.tv/karus1k">Twitch</a>
+      <a href="https://t.me/karus1k3">Telegram</a>
+      <a href="https://discord.gg/xcGN5D7ZXx">Discord</a>
+      <a href="https://www.instagram.com/_karus1k/">Instagram</a>
+      <a href="mailto:karus1knepikmi@gmail.com">Співпраця: karus1knepikmi@gmail.com</a>
+    </nav>
+    <button class="btn y dont" id="dont" type="button">Не натискати</button>
+    <p>Не є харчовим продуктом. Окропом заливати тільки чашку.</p>
+  </div>
+</footer>
+<button class="peek" id="peek" type="button" tabindex="-1" aria-hidden="true"><img alt=""><span></span></button>
+<div class="rain" id="rain" aria-hidden="true"></div>
+<div class="cookie" id="cookie" role="region" aria-label="Кукі" hidden><p>Цей сайт не збирає кукі. Тільки порожні банки маккофе. Погоджуєтесь?</p><button class="btn" id="ok" type="button">Погоджуюсь</button><button class="btn y" id="no" type="button">Ні</button></div>
+
+<script src="app.js"></script>
+<script src="more.js"></script>
+</body>
+</html>
