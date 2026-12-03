@@ -90,11 +90,25 @@ h1 span.melt{animation:melt 1.5s ease-in}
 .talk .jaw,.talk .mouth{opacity:1}
 .talk .jaw{animation:jaw .17s ease-in-out infinite alternate}
 @keyframes jaw{to{transform:translateY(3.6%) rotate(1deg)}}
+.puppet .paw{transform-origin:73.8% 97%}
+.shake .paw{animation:shake .32s ease-in-out infinite}
+.shake .bob{animation:bob .64s ease-in-out infinite}
+@keyframes shake{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(11deg) translateY(-1.5%)}}
+
+/* зайці на фоні */
+.bunnies{position:absolute;inset:-160px;background:url(img/bunny-tile.svg) 0 0/170px 170px;opacity:.5;animation:hopbg 14s linear infinite;pointer-events:none}
+.open .bunnies{opacity:.75}
+@keyframes hopbg{to{transform:translate(170px,170px)}}
+.hops{position:absolute;inset:auto 0 0;height:120px;z-index:1;pointer-events:none}
+.hops span{position:absolute;bottom:4px;left:-130px;width:96px;animation:run 11s linear infinite}
+.hops span:nth-child(2){width:64px;animation-duration:8s;animation-delay:-3s}
+.hops span:nth-child(3){width:80px;animation-duration:14s;animation-delay:-9s}
+.hops img{display:block;width:100%;transform-origin:50% 100%;animation:hop .45s cubic-bezier(.3,0,.7,1) infinite alternate}
+.hops span:nth-child(2) img{animation-duration:.36s}
+@keyframes run{to{transform:translateX(calc(100vw + 260px))}}
+@keyframes hop{from{transform:translateY(0) scale(1.08,.86)}to{transform:translateY(-58px) rotate(-10deg)}}
 
 /* smash */
-.fist{position:fixed;left:50%;top:50%;width:min(64vw,520px);z-index:80;pointer-events:none;visibility:hidden;transform-origin:15% 100%}
-.smash .fist{visibility:visible;animation:smash .75s cubic-bezier(.5,0,.9,.4) both}
-@keyframes smash{0%{transform:translate(0,-10%) rotate(60deg) scale(.7)}40%{transform:translate(-30%,-60%) rotate(-58deg) scale(1.25)}54%{transform:translate(-30%,-60%) rotate(-50deg) scale(1.2)}100%{transform:translate(40%,120%) rotate(80deg)}}
 .boom{position:fixed;left:var(--bx,40%);top:var(--by,50%);z-index:79;pointer-events:none;width:min(80vw,560px);margin:-210px 0 0 -280px;visibility:hidden;font:400 88px var(--display)}
 .smash .boom{visibility:visible;animation:boom .9s .28s both}
 @keyframes boom{0%{transform:scale(0) rotate(-20deg);opacity:1}18%{transform:scale(1.15) rotate(6deg)}70%{transform:scale(1);opacity:1}100%{transform:scale(1.1);opacity:0}}
@@ -116,7 +130,7 @@ h1 span.melt{animation:melt 1.5s ease-in}
 @keyframes slide{to{transform:translateX(-50%)}}
 
 /* cup */
-.label{background:var(--milk);background-image:var(--dots);padding-block:clamp(90px,10vw,140px)}
+.label{background:var(--milk);background-image:url(img/bunny-tile-pink.svg),var(--dots);background-size:190px 190px,16px 16px;padding-block:clamp(90px,10vw,140px)}
 .label .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:center}
 .cupbox{text-align:center;margin-top:26px}
 .saucer{position:relative;width:min(440px,100%);aspect-ratio:1;margin:0 auto;border-radius:50%;background:radial-gradient(#fff 56%,#ffd5e8 57% 60%,#fff 61%);border:var(--line);box-shadow:0 14px 0 rgba(53,21,15,.22);touch-action:pan-y;cursor:grab}
@@ -138,7 +152,7 @@ h1 span.melt{animation:melt 1.5s ease-in}
 .facts p{margin-top:14px;font-size:17px}
 
 /* shelf */
-.shelf{padding-block:clamp(90px,10vw,140px);background:linear-gradient(var(--gum),var(--hot))}
+.shelf{padding-block:clamp(90px,10vw,140px);background:url(img/bunny-tile.svg) 0 0/180px 180px,linear-gradient(var(--gum),var(--hot))}
 .shelf .lead{margin-top:18px;max-width:36em;font-weight:700}
 .rail{display:grid;gap:30px;margin-top:54px;position:relative}
 .rail::before{content:"";position:absolute;inset:-18px -4vw auto;height:26px;background:linear-gradient(#f5f5f7,#9aa0ab 45%,#e9ebef 55%,#7c828d);border:var(--line);border-radius:14px}
@@ -341,7 +355,7 @@ footer p{margin-top:26px;font-size:17px}
 .vs .btn{position:absolute;bottom:22px;left:50%;translate:-50% 0}
 
 /* game */
-.game{background:var(--mint);padding-block:clamp(90px,9vw,130px)}
+.game{background:url(img/bunny-tile.svg) 0 0/160px 160px,var(--mint);padding-block:clamp(90px,9vw,130px)}
 .game canvas{display:block;width:100%;margin-top:30px;border:6px solid var(--coffee);border-radius:18px;background:#8fd0ff;cursor:pointer;touch-action:manipulation;box-shadow:0 12px 0 var(--coffee)}
 .gameinfo{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:32px;font:400 26px/1.2 var(--display)}
 

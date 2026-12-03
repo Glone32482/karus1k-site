@@ -39,6 +39,7 @@ function sound(kind) {
 }
 $('mute').addEventListener('click', () => {
   muted = !muted;
+  if (muted && playing) { playing.pause(); stopShake(); }
   $('mute').textContent = muted ? 'Звук: ні' : 'Звук: так';
 });
 
@@ -69,7 +70,7 @@ const verdicts = [
   'За мовчання в чаті суд призначає три смішнявки.',
   'Виправданий. Але свічку за здоров\'я все одно ставимо за 333 ₴.',
   'За фразу «я потім гляну» вирок: 12 годин стріму без права перемотки.',
-  'Суд визнав тебе Житомирським перекупом. Оскарженню не підлягає.',
+  'Капустяний суд визнав тебе Житомирським перекупом. Оскарженню не підлягає.',
   'Сплетню долучено до справи. Деталі на стрімі.',
   'За пікмі-поведінку: громадські роботи на кухні в ефірі.',
   'Суд видаляється пити каву. Засідання триває на Twitch.'
@@ -114,23 +115,41 @@ function tear() {
     sachet.tabIndex = -1;
     sachet.setAttribute('aria-hidden', 'true');
     if (document.activeElement === sachet) act.focus({ preventScroll: true });
-    act.textContent = 'Стукнути молотком';
+    act.textContent = 'Потрусити капусточкою';
     crumbs(110);
     if (innerWidth <= 860) verdict.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
-    say('Суд іде! Стукни молотком і дізнайся свій вирок.');
+    say('Капустяний суд іде! Потруси капусточкою і дізнайся свій вирок.');
   }, calm ? 0 : 520);
 }
+// справжні звуки: по черзі капусточка і Петрик
+const tracks = [
+  { src: 'snd/kapustochka.mp3', boom: 'КАПУСТОЧКА!' },
+  { src: 'snd/petrik.mp3', boom: 'ПЕТРИК!' }
+].map(t => Object.assign(new Audio(t.src), { preload: 'auto', boom: t.boom }));
+let turn = 0, playing = null, shakeTimer;
+function stopShake() { stage.classList.remove('shake', 'talk'); }
 function bang() {
   let next;
   do next = Math.floor(Math.random() * verdicts.length); while (next === last);
   last = next;
+  const track = tracks[turn++ % tracks.length];
+  if (playing) { playing.pause(); playing.currentTime = 0; }
+  playing = track;
+  $('boomtxt').textContent = track.boom;
   const r = stage.getBoundingClientRect();
   root.style.setProperty('--bx', r.left + r.width * (innerWidth > 860 ? .3 : .5) + 'px');
   root.style.setProperty('--by', Math.max(180, Math.min(innerHeight - 180, r.top + r.height * .4)) + 'px');
-  if (!calm) restart(document.body, 'smash');
-  sound('bang'); sound('talk');
-  setTimeout(() => { say(verdicts[next]); crumbs(40); if (innerWidth <= 860) verdict.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' }); }, calm ? 0 : 300);
+  if (!calm) { restart(document.body, 'smash'); stage.classList.add('shake'); }
+  if (!muted) { track.currentTime = 0; track.play().catch(() => {}); }
+  const len = (!muted && isFinite(track.duration) ? track.duration : 1.6) * 1000;
+  clearTimeout(shakeTimer);
+  shakeTimer = setTimeout(stopShake, len);
+  say(verdicts[next]);
+  if (!muted) { clearTimeout(talkTimer); talkTimer = setTimeout(stopShake, len); }
+  crumbs(40);
+  if (innerWidth <= 860) verdict.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
 }
+tracks.forEach(t => t.addEventListener('ended', () => { if (playing === t) { clearTimeout(shakeTimer); stopShake(); } }));
 const press = () => hero.classList.contains('open') ? bang() : tear();
 act.addEventListener('click', press);
 sachet.addEventListener('click', press);
